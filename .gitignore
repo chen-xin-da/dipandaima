@@ -1,0 +1,23 @@
+# IDE and local build output
+.idea/
+cmake-build-*/
+
+# Eclipse / STM32CubeIDE workspace metadata
+.metadata/
+Debug/
+Release/
+
+# Generated dependency and temporary files
+*.d
+*.o
+*.obj
+*.elf
+*.map
+*.lst
+*.tmp
+*.bak
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
